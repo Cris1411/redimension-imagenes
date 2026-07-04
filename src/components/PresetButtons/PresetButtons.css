@@ -1,0 +1,55 @@
+.presets {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.presets__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  gap: var(--space-2);
+}
+
+.preset-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: var(--space-2) var(--space-2);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+  cursor: pointer;
+  text-align: center;
+}
+
+.preset-btn:hover {
+  background: var(--bg-elevated);
+  border-color: var(--accent-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+
+.preset-btn:active {
+  transform: translateY(0);
+}
+
+.preset-btn__icon {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.preset-btn__label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.preset-btn__dims {
+  font-size: 0.6rem;
+  color: var(--text-muted);
+  font-weight: 400;
+}

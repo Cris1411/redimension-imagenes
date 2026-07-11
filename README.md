@@ -140,6 +140,42 @@ La app estará disponible en <http://localhost:5173>
 
 ---
 
+## 📸 Capturas
+
+La experiencia de Forja de Píxeles está pensada para ser simple, visual y productiva:
+
+- Pantalla principal con carga de imágenes por arrastre o selección
+- Panel de ajustes para redimensionar, convertir y comprimir
+- Vista previa comparativa antes/después
+- Opción de descarga individual o en lote como ZIP
+- Botón de instalación como app para usarla como PWA
+
+> Pronto se incorporarán capturas reales de la interfaz para mostrar el flujo completo del proyecto.
+
+---
+
+## 📱 Instalar en Android y iPhone
+
+Forja de Píxeles está preparada como Progressive Web App, así que podés instalarla en tu celular como si fuera una app nativa.
+
+### Android
+
+1. Abrí la app en Chrome o Edge.
+2. Tocá el botón de menú del navegador.
+3. Seleccioná “Instalar app” o “Agregar a pantalla de inicio”.
+4. Confirmá la instalación.
+
+### iPhone
+
+1. Abrí la app en Safari.
+2. Tocá el botón de compartir.
+3. Elegí “Agregar a la pantalla de inicio”.
+4. Confirmá y ya quedará instalada.
+
+> En algunos navegadores o dispositivos, la opción puede aparecer automáticamente en la barra superior o en el menú.
+
+---
+
 ## 🎨 Diseño
 
 La interfaz sigue un estilo visual moderno con:

@@ -1,138 +1,109 @@
-
 # ✨ Forja de Píxeles — Redimensionador de Imágenes
 
 **Redimensioná, convertí y optimizá imágenes completamente en tu navegador.**  
-Sin servidores. Sin subir archivos. 100% privado y gratuito.
+Sin servidores. Sin subir archivos. 100% privado, gratuito y listo para instalarse como app.
 
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8.x-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Licencia MIT](https://img.shields.io/badge/Licencia-MIT-green?style=flat-square)](./LICENSE)
-
-</div>
+[![PWA](https://img.shields.io/badge/PWA-Instalable-5A0FC8?style=flat-square)](https://web.dev/progressive-web-apps/)
 
 ---
 
 ## 📖 Descripción
 
-**PixelForge** es una aplicación web moderna para el procesamiento de imágenes que funciona íntegramente en el navegador del usuario mediante la **Canvas API** de HTML5. No requiere backend, no almacena datos en ningún servidor y no sube archivos a internet: todo el procesamiento ocurre localmente en tu dispositivo.
+Forja de Píxeles es una aplicación web moderna para procesar imágenes de forma local y segura. Utiliza la API de Canvas de HTML5 para redimensionar, convertir y comprimir archivos sin enviar nada a un servidor.
 
-Está orientada a diseñadores, fotógrafos, desarrolladores web y cualquier usuario que necesite optimizar imágenes rápidamente sin depender de herramientas externas o de pago.
+Está pensada para diseñadores, fotógrafos, desarrolladores y cualquier persona que necesite trabajar rápido con imágenes desde el navegador.
 
 ---
 
 ## 🚀 Funcionalidades
 
-### 🖼️ Carga de Imágenes
+### 🖼️ Carga de imágenes
 
-- **Drag & Drop** — arrastrá y soltá una o múltiples imágenes directamente en la pantalla
-- **Selector de archivos** — navegación tradicional por el sistema de archivos
-- **Vista previa en miniaturas** en el panel lateral con estado de procesamiento
-- **Formatos soportados**: JPG, JPEG, PNG, WebP, BMP, GIF, AVIF, TIFF
+- Drag & Drop para subir una o varias imágenes
+- Selector de archivos del sistema
+- Vista previa en miniaturas con estado de procesamiento
+- Formatos soportados: JPG, JPEG, PNG, WebP, BMP, GIF, AVIF y TIFF
 
 ### 📐 Redimensionamiento
 
-|Modo|Descripción|
-|---|---|
-|**Exacto**|Especificá ancho y alto en píxeles con opción de bloqueo de proporción|
-|**Porcentaje**|Escalado desde 1% hasta 400% del tamaño original|
-|**Por ancho**|Fijá el ancho y el alto se calcula automáticamente|
-|**Por alto**|Fijá el alto y el ancho se calcula automáticamente|
+- Modo Exacto
+- Modo Porcentaje
+- Modo Por ancho
+- Modo Por alto
+- Presets rápidos como 4K, FHD, HD, cuadrado, Instagram, Twitter/X, thumbnail e ícono
 
-#### Presets rápidos incluidos
+### 🎨 Conversión de formato
 
-`4K (3840×2160)` · `FHD (1920×1080)` · `HD (1280×720)` · `Cuadrado (1080×1080)` · `Instagram (1080×1350)` · `Twitter/X (1500×500)` · `Thumbnail (320×180)` · `Ícono (512×512)` · `Favicon (32×32)`
+- JPG
+- PNG
+- WebP
+- BMP
 
-### 🎨 Conversión de Formato
+### 🗜️ Calidad y compresión
 
-- **JPG** — ideal para fotografías, máxima compatibilidad
-- **PNG** — soporte de transparencia (canal alfa)
-- **WebP** — formato moderno con mejor compresión
-- **BMP** — sin compresión, máxima fidelidad
+- Ajuste de calidad de 0 a 100%
+- Visualización del tamaño antes y después
+- Indicador de reducción o aumento porcentual
 
-### 🗜️ Compresión y Calidad
+### 🔀 Comparación visual
 
-- Control deslizante de calidad **0–100%** para formatos JPG y WebP
-- Visualización del **tamaño de archivo antes y después** del procesamiento
-- Indicador de **reducción o aumento porcentual** del tamaño
-
-### 🔀 Comparación Visual
-
-- **Slider interactivo** antes/después para comparar el original con el resultado
-- Modos de vista: comparación · solo original · solo resultado
+- Slider interactivo antes/después
+- Vista de comparación, solo original o solo resultado
 
 ### 📦 Descarga
 
-- **Descarga individual** de la imagen procesada
-- **Descarga en lote como ZIP** para múltiples imágenes procesadas simultáneamente
-- Nombre de archivo de salida generado automáticamente
+- Descarga individual de cada imagen procesada
+- Descarga en lote como ZIP
+- Nombres de archivo generados automáticamente
 
-### 🔒 Privacidad Total
+### 📱 Instalación como app
 
-- Ningún archivo sale de tu navegador
-- No hay telemetría ni analytics
+- Soporte de Progressive Web App (PWA)
+- Opción “Instalar app” desde la propia interfaz
+- Funciona como aplicación instalada en PC y móviles compatibles
+
+### 🔒 Privacidad total
+
+- Todo el procesamiento ocurre en tu dispositivo
+- No se suben archivos a ningún servidor
 - No requiere cuenta ni registro
 
 ---
 
-## 🛠️ Stack Tecnológico
+## 🛠️ Stack tecnológico
 
-|Tecnología|Versión|Propósito|
-|---|---|---|
-|[React](https://react.dev/)|19.x|Framework UI con hooks|
-|[TypeScript](https://www.typescriptlang.org/)|5.x|Tipado estático|
-|[Vite](https://vitejs.dev/)|8.x|Bundler y servidor de desarrollo|
-|[react-dropzone](https://react-dropzone.js.org/)|latest|Zona de arrastre de archivos|
-|[react-compare-slider](https://react-compare-slider.vercel.app/)|latest|Slider de comparación antes/después|
-|[jszip](https://stuk.github.io/jszip/)|latest|Generación de archivos ZIP en el navegador|
-|**Canvas API**|nativa|Redimensionamiento y conversión de imágenes|
-|**CSS Variables**|nativa|Sistema de diseño con dark mode|
+| Tecnología | Versión | Propósito |
+| --- | --- | --- |
+| React | 19.x | Interfaz de usuario |
+| TypeScript | 5.x | Tipado estático |
+| Vite | 8.x | Servidor de desarrollo y build |
+| react-dropzone | latest | Carga por arrastre |
+| react-compare-slider | latest | Comparación visual |
+| jszip | latest | Exportación en ZIP |
+| vite-plugin-pwa | latest | Instalación como PWA |
+| Canvas API | nativa | Procesamiento de imágenes |
 
 ---
 
-## 📁 Estructura del Proyecto
+## 📁 Estructura del proyecto
 
 ```text
 redimension-imagenes/
 ├── public/
+│   ├── manifest.webmanifest
+│   └── pwa-icon.svg
 ├── src/
 │   ├── components/
-│   │   ├── DropZone/               # Zona de carga con drag & drop
-│   │   │   ├── DropZone.tsx
-│   │   │   └── DropZone.css
-│   │   ├── ImageEditor/            # Componente orquestador principal
-│   │   │   ├── ImageEditor.tsx
-│   │   │   └── ImageEditor.css
-│   │   ├── ImagePreview/           # Vista previa con slider comparación
-│   │   │   ├── ImagePreview.tsx
-│   │   │   └── ImagePreview.css
-│   │   ├── ResizeControls/         # Controles de redimensionamiento
-│   │   │   ├── ResizeControls.tsx
-│   │   │   └── ResizeControls.css
-│   │   ├── FormatControls/         # Selección de formato y calidad
-│   │   │   ├── FormatControls.tsx
-│   │   │   └── FormatControls.css
-│   │   ├── DownloadPanel/          # Panel de procesado y descarga
-│   │   │   ├── DownloadPanel.tsx
-│   │   │   └── DownloadPanel.css
-│   │   ├── PresetButtons/          # Presets de dimensiones rápidos
-│   │   │   ├── PresetButtons.tsx
-│   │   │   └── PresetButtons.css
-│   │   └── Sidebar/                # Panel lateral con lista de imágenes
-│   │       ├── Sidebar.tsx
-│   │       └── Sidebar.css
 │   ├── hooks/
-│   │   └── useImageProcessor.ts    # Estado global y lógica de procesamiento
 │   ├── utils/
-│   │   ├── imageProcessor.ts       # Canvas API: resize, convert, compress
-│   │   ├── zipExporter.ts          # Exportación como ZIP o descarga individual
-│   │   └── formatBytes.ts          # Utilidades de formato y generación de IDs
 │   ├── types/
-│   │   └── image.types.ts          # Tipos TypeScript globales
-│   ├── App.tsx                     # Componente raíz
-│   ├── App.css                     # Estilos del layout principal
-│   ├── main.tsx                    # Punto de entrada de React
-│   └── index.css                   # Sistema de diseño CSS (variables, base, utilidades)
+│   ├── App.tsx
+│   ├── App.css
+│   ├── main.tsx
+│   └── index.css
 ├── index.html
 ├── package.json
 ├── tsconfig.json
@@ -141,78 +112,70 @@ redimension-imagenes/
 
 ---
 
-## ⚙️ Instalación y Uso
+## ⚙️ Instalación y uso
 
-### Prerrequisitos
+### Requisitos
 
-- [Node.js](https://nodejs.org/) v18 o superior
-- npm v9 o superior
+- Node.js 18 o superior
+- npm 9 o superior
 
 ### Pasos
 
 ```bash
-# 1. Clonar el repositorio
 git clone https://github.com/tu-usuario/redimension-imagenes.git
 cd redimension-imagenes
-
-# 2. Instalar dependencias
 npm install
-
-# 3. Iniciar el servidor de desarrollo
 npm run dev
 ```
 
-La aplicación estará disponible en **[http://localhost:5173](http://localhost:5173)**
+La app estará disponible en <http://localhost:5173>
 
 ### Scripts disponibles
 
-|Comando|Descripción|
-|---|---|
-|`npm run dev`|Inicia el servidor de desarrollo con HMR|
-|`npm run build`|Genera el bundle de producción optimizado|
-|`npm run preview`|Previsualiza el bundle de producción localmente|
+| Comando | Descripción |
+| --- | --- |
+| npm run dev | Inicia el servidor de desarrollo |
+| npm run build | Genera la build de producción |
+| npm run preview | Previsualiza la build localmente |
 
 ---
 
 ## 🎨 Diseño
 
-La interfaz fue diseñada siguiendo principios de **modern dark UI**:
+La interfaz sigue un estilo visual moderno con:
 
-- 🌑 **Dark mode** nativo — fondo profundo `#080814` con acentos en índigo-violeta
-- 🪟 **Glassmorphism** — header y overlays con `backdrop-filter: blur`
-- ✨ **Gradientes** — paleta `#6366f1 → #8b5cf6` (índigo a violeta)
-- 🎭 **Micro-animaciones** — transiciones suaves, hover effects y animación flotante
-- 📱 **Responsive** — adaptable a desktop, tablet y móvil
-- 🔤 **Tipografía** — [Inter](https://rsms.me/inter/) de Google Fonts
+- Dark mode elegante
+- Glassmorphism en header y overlays
+- Gradientes índigo/violeta
+- Animaciones suaves y responsive
+- Tipografía Inter
 
 ---
 
 ## 🗺️ Roadmap
 
-- [ ] Recorte de imágenes (crop) con selección visual
-- [ ] Marca de agua (watermark) con texto o imagen
-- [ ] Rotación y volteo (flip horizontal/vertical)
-- [ ] Filtros básicos (brillo, contraste, saturación)
-- [ ] Historial de configuraciones en `localStorage`
-- [ ] Exportación a formato AVIF
-- [ ] PWA (Progressive Web App) para uso offline
+- [x] PWA instalada y habilitada para instalar la app
+- [ ] Recorte de imágenes (crop)
+- [ ] Marca de agua
+- [ ] Rotación y volteo
+- [ ] Filtros básicos
+- [ ] Historial de configuraciones
+- [ ] Exportación a AVIF
 
 ---
 
 ## 📄 Licencia
 
-Este proyecto está bajo la licencia **MIT**. Podés usarlo, modificarlo y distribuirlo libremente, siempre que mantengas el aviso de copyright.
+Este proyecto se distribuye bajo licencia MIT.
 
 ---
 
 ## 👤 Autor
 
-Cristian R. Sanchez
+Cristian R. Sánchez
 
-Desarrollado con ❤️ y mucho ☕ desde Argentina 🇦🇷
+Desarrollado con ❤️ desde Argentina 🇦🇷
 
 ---
 
-⭐ Si este proyecto te fue útil, no olvides dejar una estrella en GitHub.
-
-*Todo el procesamiento ocurre en tu navegador — ningún archivo sale de tu dispositivo.*
+Si te resulta útil este proyecto, ¡te agradecería mucho una estrella en GitHub!

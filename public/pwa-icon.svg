@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Forja de Píxeles icon">
+  <rect width="512" height="512" rx="120" fill="#0f172a"/>
+  <rect x="96" y="96" width="320" height="320" rx="72" fill="#f8fafc"/>
+  <path d="M180 180h152v152H180z" fill="#38bdf8"/>
+  <path d="M212 212h88v88h-88z" fill="#0f172a"/>
+  <path d="M248 148c36 0 66 30 66 66h-40c0-14-12-26-26-26z" fill="#f59e0b"/>
+  <path d="M248 364c-36 0-66-30-66-66h40c0 14 12 26 26 26z" fill="#f59e0b"/>
+</svg>

@@ -63,7 +63,7 @@ export const ImageEditor: React.FC = () => {
             <div className="editor__welcome fade-in">
               <div className="welcome-hero">
                 <div className="welcome-hero__icon">✨</div>
-                <h2 className="welcome-hero__title">PixelForge</h2>
+                <h2 className="welcome-hero__title">Forja de Pixeles</h2>
                 <p className="welcome-hero__sub">
                   Redimensioná, convertí y optimizá imágenes<br />
                   completamente en tu navegador — sin subir nada a internet
